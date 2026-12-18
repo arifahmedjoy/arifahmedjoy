@@ -15,8 +15,10 @@
 
 ![Experience](https://img.shields.io/badge/Experience-12%2B%20Years-1E3556?style=for-the-badge&logoColor=D4AF37&labelColor=0B1220)
 ![Companies](https://img.shields.io/badge/Founder%20%26%20CEO-3%20Companies-1E3556?style=for-the-badge&logoColor=D4AF37&labelColor=0B1220)
-![Upwork Jobs](https://img.shields.io/badge/Upwork%20Jobs-359%2B-1E3556?style=for-the-badge&logoColor=D4AF37&labelColor=0B1220)
-![Client Reviews](https://img.shields.io/badge/Client%20Reviews-243-1E3556?style=for-the-badge&logoColor=D4AF37&labelColor=0B1220)
+![Upwork Jobs](https://img.shields.io/badge/Upwork%20Jobs-360%2B-1E3556?style=for-the-badge&logoColor=D4AF37&labelColor=0B1220)
+![Client Reviews](https://img.shields.io/badge/Client%20Reviews-244-1E3556?style=for-the-badge&logoColor=D4AF37&labelColor=0B1220)
+![Job Success](https://img.shields.io/badge/Job%20Success-95%25-1E3556?style=for-the-badge&logoColor=D4AF37&labelColor=0B1220)
+![Repositories](https://img.shields.io/badge/Repositories-170%2B-1E3556?style=for-the-badge&logoColor=D4AF37&labelColor=0B1220)
 
 <br/>
 
@@ -39,7 +41,8 @@ I'm **Engr. Arif Ahmed Joy**, a computer engineer (BEng, CSE, University of Asia
   - [**Avalon Incorporation**](https://avalonincorporation.com)
   - [**Avalon Global Solutions LLC**](https://avalonglobalsolutions.com)
 - 🛠️ **12+ years** in web hosting, server troubleshooting and email systems, from the terminal to the boardroom
-- ⭐ Freelancer by passion and choice: **Top Rated** on Upwork with **359+ jobs** delivered, **243 client reviews**, and a long-term trusted partner for agencies and startups
+- ⭐ Freelancer by passion and choice: **Top Rated** on Upwork with **360+ jobs** delivered, **244 client reviews**, a **95% Job Success** score, and a long-term trusted partner for agencies and startups
+- 🛠️ Builder at heart: **170+ repositories** (30 public) across PHP, JavaScript and TypeScript, with 30 new projects started in 2026, from WHMCS modules and Astro/Strapi sites to MCP servers and AI tooling
 - 🌍 Based in **Dhaka, Bangladesh** and working across time zones
 - 🗣️ Bengali (native) · English (fluent) · Hindi (conversational)
 
@@ -59,6 +62,7 @@ I'm **Engr. Arif Ahmed Joy**, a computer engineer (BEng, CSE, University of Asia
 | 🔐 | **Security & Performance** | SSL, firewalls, malware cleanup, resource tuning |
 | 🧾 | **Hosting Business Ops** | WHMCS automation, provisioning workflows, support and billing integrations |
 | 💻 | **Full-Stack Development** | Node.js, Express, NestJS, React and Next.js apps, plus PHP and Smarty customisation |
+| 🚀 | **Jamstack & Headless** | Astro and Next.js front ends on Strapi, deployed to self-hosted Coolify |
 
 ---
 
@@ -112,6 +116,11 @@ I'm **Engr. Arif Ahmed Joy**, a computer engineer (BEng, CSE, University of Asia
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Smarty](https://img.shields.io/badge/Smarty-E4A11B?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 ---
 
