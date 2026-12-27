@@ -42,7 +42,7 @@ I'm **Engr. Arif Ahmed Joy**, a computer engineer (BEng, CSE, University of Asia
   - [**Avalon Global Solutions LLC**](https://avalonglobalsolutions.com)
 - 🛠️ **12+ years** in web hosting, server troubleshooting and email systems, from the terminal to the boardroom
 - ⭐ Freelancer by passion and choice: **Top Rated** on Upwork with **360+ jobs** delivered, **244 client reviews**, a **95% Job Success** score, and a long-term trusted partner for agencies and startups
-- 🛠️ Builder at heart: **170+ repositories** (30 public) across PHP, JavaScript and TypeScript, with 30 new projects started in 2026, from WHMCS modules and Astro/Strapi sites to MCP servers and AI tooling
+- 🛠️ Builder at heart: **170+ repositories** (31 public) across PHP, JavaScript and TypeScript, with 32 new projects started in 2026, from WHMCS modules and Astro/Strapi sites to MCP servers and AI tooling
 - 🌍 Based in **Dhaka, Bangladesh** and working across time zones
 - 🗣️ Bengali (native) · English (fluent) · Hindi (conversational)
 
