@@ -42,6 +42,7 @@ I'm **Engr. Arif Ahmed Joy**, a computer engineer (BEng, CSE, University of Asia
   - [**Avalon Global Solutions LLC**](https://avalonglobalsolutions.com)
 - 🛠️ **12+ years** in web hosting, server troubleshooting and email systems, from the terminal to the boardroom
 - ⭐ Freelancer by passion and choice: **Top Rated** on Upwork with **360+ jobs** delivered, **244 client reviews**, a **95% Job Success** score, and a long-term trusted partner for agencies and startups
+- 👗 Also building **[Aricon Fashion](https://ariconfashion.com)**, a Bangladesh fashion brand on a custom Astro storefront, self-deployed with Docker on Coolify
 - 🛠️ Builder at heart: **170+ repositories** (31 public) across PHP, JavaScript and TypeScript, with 32 new projects started in 2026, from WHMCS modules and Astro/Strapi sites to MCP servers and AI tooling
 - 🌍 Based in **Dhaka, Bangladesh** and working across time zones
 - 🗣️ Bengali (native) · English (fluent) · Hindi (conversational)
@@ -134,6 +135,10 @@ I'm a big believer in owning your infrastructure. Where a SaaS bill can be repla
 | 🐞 Error & performance tracking | **GlitchTip** | Sentry |
 | 📝 Headless CMS | **Strapi** | Contentful |
 | 📧 Newsletters | **Sendy + Amazon SES** | Mailchimp |
+| 🔐 | Secrets management | **HashiCorp Vault** | AWS Secrets Manager, Doppler |
+| 📣 | Social media scheduling | **StackPost** | Buffer, Hootsuite |
+| 📡 | Uptime monitoring | **Uptime Kuma** | Pingdom, UptimeRobot |
+| 🖥️ | SSH fleet management | **Termix** | Termius |
 | 🔁 Containerised everything | **Docker** | Manual installs |
 
 ---
